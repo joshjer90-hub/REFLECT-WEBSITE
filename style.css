@@ -1,0 +1,141 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  color: #2c3e50;
+}
+
+header {
+  background: #34495e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2.5em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #f1c40f;
+  text-decoration: none;
+  font-weight: bold;
+  transition-behavior: var(red);
+  transition: all 0.3s;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: url('images/reflective-bg.jpg') no-repeat center center/cover;
+  color: rgb(167, 179, 10);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.service {
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background: #34495e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease-in-out;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  color: #2C3E50;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  color: #3498db;
+}
+.gallery-page {
+  text-align: center;
+  padding: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+/* Default desktop layout */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr; /* stack services vertically */
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr; /* one image per row */
+  }
+
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  body {
+    font-size: 16px; /* readable on small screens */
+  }
+}
